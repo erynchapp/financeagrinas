@@ -12,6 +12,9 @@ export const auth = betterAuth({
   appName: 'Sentra Rent',
   baseURL: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
   secret: process.env.BETTER_AUTH_SECRET || '',
+  advanced: {
+    useSecureCookies: true, // Wajib untuk HTTPS di production
+  },
   trustedOrigins: process.env.NEXT_PUBLIC_APP_URL
     ? [process.env.NEXT_PUBLIC_APP_URL]
     : ['http://localhost:3000'],
