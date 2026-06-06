@@ -87,6 +87,8 @@ export const auth = betterAuth({
   },
 } satisfies BetterAuthOptions);
 
+// ada perubahan auth
+
 export const getServerSession = cache(
   async () =>
     await auth.api.getSession({
