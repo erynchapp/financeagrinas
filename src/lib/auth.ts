@@ -10,10 +10,10 @@ import { transporter } from '@/db/mailer';
 export const auth = betterAuth({
   // ← TAMBAH
   appName: 'Sentra Rent',
-  baseURL: process.env.BETTER_AUTH_URL || 'http://localhost:3000',
+  baseURL: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
   secret: process.env.BETTER_AUTH_SECRET || '',
-  trustedOrigins: process.env.BETTER_AUTH_URL
-    ? [process.env.BETTER_AUTH_URL]
+  trustedOrigins: process.env.NEXT_PUBLIC_APP_URL
+    ? [process.env.NEXT_PUBLIC_APP_URL]
     : ['http://localhost:3000'],
   // ↑ TAMBAH
 
